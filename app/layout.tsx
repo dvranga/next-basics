@@ -26,8 +26,10 @@ export default function RootLayout({
     <html lang="en">
       <body
         className={`${geistSans.variable} ${geistMono.variable} antialiased`}
-      >
+        >
+        <header>Header</header>
         {children}
+      <footer>Footer</footer>
       </body>
     </html>
   );
